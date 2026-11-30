@@ -18,16 +18,12 @@ import java.util.zip.ZipEntry;
 import java.util.zip.ZipFile;
 
 /**
- * Agent Javy uruchamiany PO unsup (kolejność -javaagent w parametrach JVM):
- *   -javaagent:unsup.jar -javaagent:drehmal-dedupe.jar
- *
  * Szuka w mods/ jarów z tym samym id moda (fabric.mod.json). Z każdej grupy duplikatów zostawia plik
  * z paczki (ten, którym zarządza unsup — lista w .unsup-state.json, sekcja "lastState"), a resztę
  * przenosi do mods_duplikaty/. Gdy żaden z duplikatów nie jest z paczki, zostaje najnowszy plik.
  */
-public final class DuplicateModsAgent {
+final class DuplicateMods {
 
-    private static final String LOG_PREFIX = "[drehmal-dedupe] ";
     private static final Path MODS_DIR = Paths.get("mods");
     private static final Path DUPLICATES_DIR = Paths.get("mods_duplikaty");
     private static final Path UNSUP_STATE = Paths.get(".unsup-state.json");
@@ -36,19 +32,10 @@ public final class DuplicateModsAgent {
     private static final Pattern LAST_STATE_START = Pattern.compile("\"lastState\"\\s*:\\s*\\{");
     private static final Pattern STATE_KEY = Pattern.compile("\"([^\"]+)\"\\s*:");
 
-    private DuplicateModsAgent() {
+    private DuplicateMods() {
     }
 
-    public static void premain(String argument) {
-        try {
-            removeDuplicates();
-        } catch (Exception error) {
-            // agent nigdy nie może zablokować startu gry
-            log("blad, pomijam sprawdzanie duplikatow: " + error);
-        }
-    }
-
-    private static void removeDuplicates() throws IOException {
+    static void run() throws IOException {
         if (!Files.isDirectory(MODS_DIR)) {
             return;
         }
@@ -65,13 +52,13 @@ public final class DuplicateModsAgent {
             for (Path jar : jars) {
                 if (!jar.equals(keeper)) {
                     moveAside(jar);
-                    log(group.getKey() + ": zostaje " + keeper.getFileName() + ", odlozony " + jar.getFileName());
+                    Log.info(group.getKey() + ": zostaje " + keeper.getFileName() + ", odlozony " + jar.getFileName());
                     moved++;
                 }
             }
         }
         if (moved > 0) {
-            log("odlozono " + moved + " zdublowanych modow do " + DUPLICATES_DIR);
+            Log.info("odlozono " + moved + " zdublowanych modow do " + DUPLICATES_DIR);
         }
     }
 
@@ -146,9 +133,5 @@ public final class DuplicateModsAgent {
     private static void moveAside(Path jar) throws IOException {
         Files.createDirectories(DUPLICATES_DIR);
         Files.move(jar, DUPLICATES_DIR.resolve(jar.getFileName()), StandardCopyOption.REPLACE_EXISTING);
-    }
-
-    private static void log(String message) {
-        System.out.println(LOG_PREFIX + message);
     }
 }

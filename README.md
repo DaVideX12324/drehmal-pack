@@ -7,16 +7,16 @@ porównuje folder z paczką i dociąga zmiany, zanim Minecraft się załaduje.
 ## Instalacja (ATLauncher) — raz
 
 1. Zainstaluj w ATLauncherze paczkę **Drehmal 2.2.2f** (albo użyj swojej instancji Drehmala na 1.20.1 Fabric).
-2. Pobierz z folderu [`unsup/`](unsup/) trzy pliki: `unsup.jar`, `unsup.ini` i `drehmal-dedupe.jar`, i wrzuć je do
+2. Pobierz z folderu [`unsup/`](unsup/) trzy pliki: `unsup.jar`, `unsup.ini` i `drehmal-agent.jar`, i wrzuć je do
    **głównego folderu instancji** (tam, gdzie są `mods`, `config`, `options.txt`). W ATLauncherze: instancja →
    *Open Folder*.
 3. Instancja → *Settings* → zakładka *Java/Minecraft* → **Java Parameters**: dopisz na końcu (kolejność ważna)
    ```
-   -javaagent:unsup.jar -javaagent:drehmal-dedupe.jar
+   -javaagent:drehmal-agent.jar=backup -javaagent:unsup.jar -javaagent:drehmal-agent.jar
    ```
    Jeśli pole było puste, wpisz całość (domyślne flagi ATLaunchera + agenci):
    ```
-   -XX:+UnlockExperimentalVMOptions -XX:+UseG1GC -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M -javaagent:unsup.jar -javaagent:drehmal-dedupe.jar
+   -XX:+UnlockExperimentalVMOptions -XX:+UseG1GC -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M -javaagent:drehmal-agent.jar=backup -javaagent:unsup.jar -javaagent:drehmal-agent.jar
    ```
    Zapisz przyciskiem **Save**.
 4. Jeśli masz w `mods` AutoModpacka (`automodpack-*.jar`, `automodpack-generated.jar`) — usuń go.
@@ -27,9 +27,13 @@ zostanie odłożony obok, nie skasowany.
 
 Twoje własne mody (np. shadery, minimapy) zostają — unsup usuwa tylko pliki, które sam wcześniej zainstalował.
 
-`drehmal-dedupe.jar` uruchamia się zaraz po unsup: jeśli ten sam mod leży w `mods` dwa razy (np. Twoja nowsza
-wersja + wersja z paczki), zostawia wersję z paczki (zgodną z serwerem), a resztę przenosi do `mods_duplikaty/`.
-Źródło: `.tools/dedupe-agent/`.
+`drehmal-agent.jar` jest w parametrach dwa razy, wokół unsup:
+- **przed unsup** (`=backup`): jeśli zawartość `mods` zmieniła się od ostatniej kopii, pakuje cały folder do
+  `mods_kopie/mods_<data>.zip` (5 ostatnich kopii),
+- **po unsup**: jeśli ten sam mod leży w `mods` dwa razy (np. Twoja nowsza wersja + wersja z paczki), zostawia
+  wersję z paczki (zgodną z serwerem), a resztę przenosi do `mods_duplikaty/`.
+
+Źródło: `.tools/drehmal-agent/`.
 
 ## Dla admina — aktualizacja automatyczna
 
