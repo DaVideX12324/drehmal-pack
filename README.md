@@ -21,7 +21,17 @@ zostanie odłożony obok, nie skasowany.
 
 Twoje własne mody (np. shadery, minimapy) zostają — unsup usuwa tylko pliki, które sam wcześniej zainstalował.
 
-## Dla admina — zmiana modów
+## Dla admina — aktualizacja automatyczna
+
+`server update.bat` na serwerze robi wszystko sam:
+1. `wolfo.jar --update-only` — aktualizuje mody serwera z Modrinth,
+2. `.tools/sync_from_server.py` — porównuje jary serwera z paczką po hashach, podmienia zmienione mody
+   (Modrinth, a gdy go tam nie ma — `packwiz curseforge detect`), usuwa stare, robi commit i push,
+3. startuje serwer.
+
+Ręcznie: `python -I .tools\sync_from_server.py "<folder serwera>" . [--dry-run] [--no-push]`.
+
+## Dla admina — zmiana modów ręcznie
 
 Narzędzie: `.tools/packwiz.exe` (nie ma go w repo — binarka z
 [GitHub Actions packwiz](https://github.com/packwiz/packwiz/actions)).
