@@ -7,12 +7,18 @@ porównuje folder z paczką i dociąga zmiany, zanim Minecraft się załaduje.
 ## Instalacja (ATLauncher) — raz
 
 1. Zainstaluj w ATLauncherze paczkę **Drehmal 2.2.2f** (albo użyj swojej instancji Drehmala na 1.20.1 Fabric).
-2. Pobierz z folderu [`unsup/`](unsup/) dwa pliki: `unsup.jar` i `unsup.ini`, i wrzuć je do **głównego folderu
-   instancji** (tam, gdzie są `mods`, `config`, `options.txt`). W ATLauncherze: instancja → *Open Folder*.
-3. Instancja → *Settings* → zakładka *Java/Minecraft* → **Java Parameters**: dopisz na końcu
+2. Pobierz z folderu [`unsup/`](unsup/) trzy pliki: `unsup.jar`, `unsup.ini` i `drehmal-dedupe.jar`, i wrzuć je do
+   **głównego folderu instancji** (tam, gdzie są `mods`, `config`, `options.txt`). W ATLauncherze: instancja →
+   *Open Folder*.
+3. Instancja → *Settings* → zakładka *Java/Minecraft* → **Java Parameters**: dopisz na końcu (kolejność ważna)
    ```
-   -javaagent:unsup.jar
+   -javaagent:unsup.jar -javaagent:drehmal-dedupe.jar
    ```
+   Jeśli pole było puste, wpisz całość (domyślne flagi ATLaunchera + agenci):
+   ```
+   -XX:+UnlockExperimentalVMOptions -XX:+UseG1GC -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M -javaagent:unsup.jar -javaagent:drehmal-dedupe.jar
+   ```
+   Zapisz przyciskiem **Save**.
 4. Jeśli masz w `mods` AutoModpacka (`automodpack-*.jar`, `automodpack-generated.jar`) — usuń go.
 5. Uruchom grę. Przy pierwszym starciu unsup pobierze mody (okienko z paskiem postępu), potem już tylko zmiany.
 
@@ -20,6 +26,10 @@ Jeśli unsup zapyta o konflikt pliku (masz już ten sam mod w innej wersji) — 
 zostanie odłożony obok, nie skasowany.
 
 Twoje własne mody (np. shadery, minimapy) zostają — unsup usuwa tylko pliki, które sam wcześniej zainstalował.
+
+`drehmal-dedupe.jar` uruchamia się zaraz po unsup: jeśli ten sam mod leży w `mods` dwa razy (np. Twoja nowsza
+wersja + wersja z paczki), zostawia wersję z paczki (zgodną z serwerem), a resztę przenosi do `mods_duplikaty/`.
+Źródło: `.tools/dedupe-agent/`.
 
 ## Dla admina — aktualizacja automatyczna
 
