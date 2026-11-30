@@ -1,0 +1,13 @@
+name = "Underlay"
+filename = "underlay-1.0.5-fabric-mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iltKD9qU/versions/9eqzwvGP/underlay-1.0.5-fabric-mc1.20.1.jar"
+hash-format = "sha512"
+hash = "c3f36b8cf8a9bd22bf21142d04495adb26237c645ce49c6cbf2bfd898517b9bcdd8a8409de1c602d044fe1a3e0f481d024d11751e2cd093e77e37d4c50444d81"
+
+[update]
+[update.modrinth]
+mod-id = "iltKD9qU"
+version = "9eqzwvGP"

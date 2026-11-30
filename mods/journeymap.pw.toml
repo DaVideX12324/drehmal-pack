@@ -1,0 +1,13 @@
+name = "JourneyMap"
+filename = "journeymap-fabric-1.20.1-6.0.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lfHFW1mp/versions/OLnxUVOS/journeymap-fabric-1.20.1-6.0.8.jar"
+hash-format = "sha512"
+hash = "9795dc9b14ab6c28b46a91059bf479fb82c02cea529db6886068fa55f9208a41b071d87c49188986edbb39213abbb7a12cc4264f1241651ba0ebe987a8a32ec2"
+
+[update]
+[update.modrinth]
+mod-id = "lfHFW1mp"
+version = "OLnxUVOS"

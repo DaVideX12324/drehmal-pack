@@ -1,0 +1,13 @@
+name = "[ETF] Entity Texture Features"
+filename = "entity_texture_features-7.2.7-1.20.1-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/BVzZfTc1/versions/1gQmiWMR/entity_texture_features-7.2.7-1.20.1-fabric.jar"
+hash-format = "sha512"
+hash = "a6fad89d7ada0702fdfe2d4ab0b79638bf7bd302f418ed906bcc8b2772be0bf549793744f15e945a5869654ad1dae796201c8c619db9e856ac138a8a09738b02"
+
+[update]
+[update.modrinth]
+mod-id = "BVzZfTc1"
+version = "1gQmiWMR"

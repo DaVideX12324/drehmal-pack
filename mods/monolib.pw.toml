@@ -1,0 +1,13 @@
+name = "MonoLib"
+filename = "monolib-fabric-1.20.1-4.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9leXt4A5/versions/P4nbI5Ba/monolib-fabric-1.20.1-4.1.2.jar"
+hash-format = "sha512"
+hash = "f268738ab0feb4633ea0debbce6175be3bf574b682061a1e64ce449eb896289afbdc8741a97e79b362c182e2b88fee27e09c45ef28aecd4fd15c1dfaed803724"
+
+[update]
+[update.modrinth]
+mod-id = "9leXt4A5"
+version = "P4nbI5Ba"

@@ -1,0 +1,13 @@
+name = "Drehmal"
+author = "DaVideX"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "10d8048747eff316bfd174544e9e0213513956f4bb499f1960ec3f9ec58f4a93"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.20.1"

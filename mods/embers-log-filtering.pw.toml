@@ -1,0 +1,13 @@
+name = "Ember's Log Filtering"
+filename = "logfilter-fabric-1.20.1-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FQe0irLI/versions/nySlJIK6/logfilter-fabric-1.20.1-1.1.2.jar"
+hash-format = "sha512"
+hash = "ab40574de5ccfe17ec3c278fc4345e32aac6619f49f434565c512e92ffbb949ff0327b65a49944148e8f734f29f96445be4b30effffc032d1507e49c3761a10a"
+
+[update]
+[update.modrinth]
+mod-id = "FQe0irLI"
+version = "nySlJIK6"

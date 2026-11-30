@@ -1,0 +1,13 @@
+name = "Templates 2"
+filename = "templates-mod-2.5.2+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cL15qXuP/versions/uUw7BLF6/templates-mod-2.5.2%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "620aec954fb18c380ba8b0c8c59e05b56c514465e56a92f84ada42744342ca935931f87d409286ae945953a401dc8e446cff96b6f5316af4b370792dc52dee60"
+
+[update]
+[update.modrinth]
+mod-id = "cL15qXuP"
+version = "uUw7BLF6"

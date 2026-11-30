@@ -1,0 +1,13 @@
+name = "Squat Grow"
+filename = "squatgrow-fabric-5.3.0+mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/b5JMdB5V/versions/v3NqAdaq/squatgrow-fabric-5.3.0%2Bmc1.20.1.jar"
+hash-format = "sha512"
+hash = "44aa533a69e48734f0c225511022b74c93fbe96ecdcd49aed4122ea71854e146744f81e81d1b292725e4b550c421c723653907322d50bcfcdafc2f9c66ddbee4"
+
+[update]
+[update.modrinth]
+mod-id = "b5JMdB5V"
+version = "v3NqAdaq"
