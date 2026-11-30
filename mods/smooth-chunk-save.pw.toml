@@ -1,13 +1,13 @@
 name = "Server Performance - Smooth Chunk Save"
-filename = "smoothchunk-fabric-1.20.1-4.1.jar"
+filename = "smoothchunk-fabric-1.20.1-4.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "1136d8d1ebc37dc7754f22ebe7ee24ac91166ce3"
+hash = "f05d3cc58db79cfe5ad4d6702b70b2b7f9e8f7c4"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6296630
+file-id = 9255089
 project-id = 582327

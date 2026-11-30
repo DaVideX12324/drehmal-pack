@@ -1,13 +1,13 @@
 name = "Chunk Sending"
-filename = "chunksending-fabric-1.20.1-3.9.jar"
+filename = "chunksending-fabric-1.20.1-4.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "9282bc02e0e250ab1a0f07f2e85f6d205103f980"
+hash = "e1c88c7a3b3bfea98f01514283fd4d9aaca70c31"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8752597
+file-id = 9051361
 project-id = 831663

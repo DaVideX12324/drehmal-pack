@@ -57,7 +57,7 @@ metafile = true
 
 [[files]]
 file = "mods/chunk-sending-forge-fabric.pw.toml"
-hash = "db16d72ea9bfd3fc6600bc7b609a2d3efa59b55da76a3d325529a4a9aeb8783d"
+hash = "2a7a966c0f2382d6e460a8285d39d074ca3fce9c6d348a0070d1a42361aa7352"
 metafile = true
 
 [[files]]
@@ -92,7 +92,7 @@ metafile = true
 
 [[files]]
 file = "mods/connectivity.pw.toml"
-hash = "dfb3791da12798522449390e0bd4199ee47ee682c10e37dffa534713decd9913"
+hash = "5bb05959f30737fc33afd317d7ccad695d93f22222eb4753f3b0d128dc6e7c03"
 metafile = true
 
 [[files]]
@@ -197,12 +197,12 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "57b02207c8323939025718c051dd7a2e18dae34ad6ca27753760a8e44880d9af"
+hash = "6b044a0c8e35df7540bafabea919afa4931ee32999644c9a83b19186a91630dd"
 metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "a2a3caa3e641c65f700ea73f0bb5f9de09893d0dd4894852cdb1b717f2f6e527"
+hash = "548b505c77a3dd2b042028a41bda8c82a10204e16540b40085dd01a218a22107"
 metafile = true
 
 [[files]]
@@ -516,7 +516,7 @@ metafile = true
 
 [[files]]
 file = "mods/smooth-chunk-save.pw.toml"
-hash = "e44316486c859d62cbbcc82d25ba566308b89e737c19d2d0e0afa24fa83a2da3"
+hash = "af998adafc9308424ce71edec4cf3170660c4dea60d12ebfb10e53ff84d5bd46"
 metafile = true
 
 [[files]]
