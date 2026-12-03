@@ -11,6 +11,11 @@ hash = "e94fd2f80b6029f19fb0c68d5bbf443a21645af0d668c5a544e3b3f23508fb61"
 metafile = true
 
 [[files]]
+file = "mods/anti-item-break.pw.toml"
+hash = "076a0e844e3ea38857db04c9f59adefb5873820fb03b806efb378d8149661b9f"
+metafile = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "f3f98ccb142504aa558f3250b5a9bcda5d9fb45634562a4b7f886489575f6f5a"
 metafile = true

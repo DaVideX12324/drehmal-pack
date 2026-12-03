@@ -1,0 +1,13 @@
+name = "Anti Item Break"
+filename = "antiitembreak-1.0.0+1.20.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/DYfxb7Ev/versions/NSsNUZ24/antiitembreak-1.0.0%2B1.20.jar"
+hash-format = "sha512"
+hash = "d2c4395f68a3b8963742127fca9d14a5060a5e2423eca832bd4db8e5288a8a006002b4c54f17bb66d7feca03c6ab8aba0b1132ebc496090503bc867ad39a7796"
+
+[update]
+[update.modrinth]
+mod-id = "DYfxb7Ev"
+version = "NSsNUZ24"
