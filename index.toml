@@ -31,11 +31,6 @@ hash = "6ce0e62fd963c7508f6ce085bb14d7119b60486d363c0464e99b1f147266e3d7"
 metafile = true
 
 [[files]]
-file = "mods/better-climbing.pw.toml"
-hash = "9c19d98d506afb126972e894249db28bd404540146d45db2e66a1c20aaf9fed3"
-metafile = true
-
-[[files]]
 file = "mods/block-runner.pw.toml"
 hash = "670b5d665c4e586698d244ba3e0862c6feb94ca23c0d1312f000ee81aeaa52ed"
 metafile = true
@@ -123,11 +118,6 @@ metafile = true
 [[files]]
 file = "mods/cupboard.pw.toml"
 hash = "56e8f1135aa5ab37b34b5040457499a78adedf84d8a0542315a51c29cf54f0dc"
-metafile = true
-
-[[files]]
-file = "mods/cut-through.pw.toml"
-hash = "119642cc64a5790f42738939121ea5a08100eb0c3867d7f64ead1a4d0eb8a163"
 metafile = true
 
 [[files]]
@@ -291,18 +281,8 @@ hash = "9694dc72c7992f216de75b1c948cd4ab81a16b79ae8119f189c47e391b226500"
 metafile = true
 
 [[files]]
-file = "mods/immersive-ui.pw.toml"
-hash = "71ddcef1fbd1b128a705ce8f9a57e8aeda4421f08c47241484d08bd264cb7c98"
-metafile = true
-
-[[files]]
 file = "mods/indium.pw.toml"
 hash = "cb85864ff2d3936a5ab4f7e7ccf763dbda0153412ba52c95a63b29677a012aaf"
-metafile = true
-
-[[files]]
-file = "mods/inventory-sorting.pw.toml"
-hash = "b5661c408bd1b00cdfff31a4e02133d09c6da01bc47bec347313be4f614b269b"
 metafile = true
 
 [[files]]
@@ -437,11 +417,6 @@ metafile = true
 [[files]]
 file = "mods/moonlight.pw.toml"
 hash = "7514afa6b2998c92b98924f42bce3c8d76c32a39d7a42ef3bff254cd06ef0bf0"
-metafile = true
-
-[[files]]
-file = "mods/nemos-inventory-sorting.pw.toml"
-hash = "a5c64beab6d44b53172bd7d87e9cd1274b262260b5a424e817ef7317a91cb1e8"
 metafile = true
 
 [[files]]
