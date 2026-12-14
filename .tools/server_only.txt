@@ -1,0 +1,4 @@
+# Mody z folderu mods serwera, których sync_from_server.py NIE dodaje do paczki graczy.
+# Jedna linia = początek nazwy jara (wielkość liter bez znaczenia). AutoModpack jest pomijany zawsze.
+
+mobstacker-   # mob-stacker: działa po stronie serwera, klient potrzebny tylko do GUI

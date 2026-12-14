@@ -45,6 +45,9 @@ Twoje własne mody (np. shadery, minimapy) zostają — unsup usuwa tylko pliki,
 
 Ręcznie: `python -I .tools\sync_from_server.py "<folder serwera>" . [--dry-run] [--no-push]`.
 
+Mody tylko dla serwera (np. mob-stacker) są wpisane w `.tools/server_only.txt` — synchronizacja ich nie dodaje
+do paczki.
+
 ## Dla admina — zmiana modów ręcznie
 
 Narzędzie: `.tools/packwiz.exe` (nie ma go w repo — binarka z

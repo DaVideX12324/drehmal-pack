@@ -406,10 +406,6 @@ hash = "bad9b4eab9840941885c1e907df4e5ff8cb4147c043a18e50200fb18409b7b8c"
 metafile = true
 
 [[files]]
-file = "mods/mobstacker-1.20.1-fabric-1.10.1.jar"
-hash = "2c57c4762a014db3e1799cd340916313e08b86083e13581dccddb362ac5b11d1"
-
-[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "0d438cc5a467aae6a9aa439a4547f990dfbaa4dc4e7bf5dbabf6d6e839411e83"
 metafile = true

@@ -90,13 +90,29 @@ def run(command, cwd):
 
 # ---------- stan serwera i paczki ----------
 
-def server_jars(server_dir):
+def load_server_only(pack_dir):
+    """Początki nazw jarów, które zostają tylko na serwerze (plik .tools/server_only.txt)."""
+    prefixes = ["automodpack"]
+    path = os.path.join(pack_dir, ".tools", "server_only.txt")
+    if os.path.isfile(path):
+        with open(path, encoding="utf-8") as file:
+            for line in file:
+                line = line.split("#", 1)[0].strip().lower()
+                if line:
+                    prefixes.append(line)
+    return prefixes
+
+
+def server_jars(server_dir, server_only):
     """Lista (ścieżka, wymuszona_strona) wszystkich jarów, które mają trafić do paczki."""
     jars = []
     mods = os.path.join(server_dir, "mods")
     for name in sorted(os.listdir(mods)):
-        if name.endswith(".jar") and not name.lower().startswith("automodpack"):
-            jars.append((os.path.join(mods, name), None))
+        if not name.endswith(".jar"):
+            continue
+        if name.lower().startswith(tuple(server_only)):
+            continue
+        jars.append((os.path.join(mods, name), None))
     client_mods = os.path.join(server_dir, "automodpack", "host-modpack", "main", "mods")
     if os.path.isdir(client_mods):
         for name in sorted(os.listdir(client_mods)):
@@ -142,7 +158,7 @@ def main():
     new_jars = []
 
     # 1. które jary serwera już są w paczce (po hashu)
-    for jar_path, forced_side in server_jars(server_dir):
+    for jar_path, forced_side in server_jars(server_dir, load_server_only(pack_dir)):
         hashes = {"sha512": file_hash(jar_path, "sha512"), "sha1": file_hash(jar_path, "sha1")}
         match = None
         for entry_path, entry in entries.items():
